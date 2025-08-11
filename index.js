@@ -1,3 +1,18 @@
+// objeto do usuário
+const usuario = { nome: "Raphael", matricula: "123456", pendencia: false, acessibilidade: true };
+
+// lista objetos de armários
+const armarios = [
+  { id: 1, formato: "padrao", status: true, acessivel: false },
+  { id: 2, formato: "padrao", status: true, acessivel: false },
+  { id: 3, formato: "padrao", status: true, acessivel: false },
+  { id: 4, formato: "padrao", status: false, acessivel: true },
+  { id: 5, formato: "padrao", status: false, acessivel: true },
+  { id: 6, formato: "duplo", status: true, acessivel: true },
+  { id: 7, formato: "duplo", status: false, acessivel: true },
+  { id: 8, formato: "duplo", status: false, acessivel: true },  
+];
+
 function reservarArmario() {
   // obter tipo de armário selecionado pelo usuário no html.
   let tipoSelecionado = document.getElementById("tipoArmario").value;
